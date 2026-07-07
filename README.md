@@ -8,6 +8,7 @@ Technical enough to build it, organized enough to run it, and people-focused eno
   <img src="https://img.shields.io/badge/IT%20Student-BCA-blue?style=for-the-badge" alt="IT Student"/>
   <img src="https://img.shields.io/badge/Based%20in-Hetauda%2C%20Nepal-green?style=for-the-badge" alt="Location"/>
   <img src="https://img.shields.io/badge/Expected%20Graduation-2027-orange?style=for-the-badge" alt="Graduation"/>
+  <a href="https://shreya-mishra.com.np"><img src="https://img.shields.io/badge/Portfolio-shreya--mishra.com.np-black?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
 </p>
 
 ---
@@ -113,6 +114,9 @@ IT student with real-world experience across full-stack development, mobile apps
 ### 📫 Connect with Me
 
 <p align="left">
+  <a href="https://shreya-mishra.com.np">
+    <img src="https://img.shields.io/badge/Website-000000?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+  </a>
   <a href="mailto:shreeyaamishraa@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
   </a>
